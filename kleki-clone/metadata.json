@@ -1,0 +1,5 @@
+{
+  "name": "Kleki Clone",
+  "description": "A pixel-perfect functional replica of the Kleki painting tool featuring a custom drawing engine, layer system, advanced color picker, and full brush settings.",
+  "requestFramePermissions": []
+}
